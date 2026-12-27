@@ -1,0 +1,42 @@
+HYDRO STRIKE - model kaynakları
+
+Askerler: Microsoft Rocketbox (MIT)
+Animasyonlar: Adobe Mixamo
+Sandık, bariyer, lamba: Poly Haven (CC0)
+
+Silahlar (Sketchfab):
+- AR-15 style rifle | SpatialNeglect | CC Attribution | https://sketchfab.com/3d-models/none-50d33435445e439c95e3b36e9d4bd798
+- KRSV VECTOR | h1ggs | CC Attribution | https://sketchfab.com/3d-models/none-609166faf8e5416f957c88e0af657e09
+- Remington 870 Police Magnum 12 Gauge Shotgun | 8sianDude | CC Attribution | https://sketchfab.com/3d-models/none-eea11de7e9d24b6683962b8388c319eb
+- USMC M40A5 Sniper | Urpo | CC Attribution | https://sketchfab.com/3d-models/none-f724d89f40db46b0afce2b57ac6d4823
+- Colt 1911 | Hung Do | CC Attribution | https://sketchfab.com/3d-models/none-e9c4fa703b6f4b388d84068c417da642
+- M9 Bayonet knife | Michael Karel | CC Attribution | https://sketchfab.com/3d-models/none-eb61a59f65e449d2a2eabbaef76a4a43
+- Colt Python | Homeless_Models | CC Attribution | https://sketchfab.com/3d-models/none-e47be5f609ef415f97b51b264cd16259
+- M249 Machine Gun | Kendrick Russell | CC Attribution | https://sketchfab.com/3d-models/none-bf0105376a2d4c37926f3ce95316460d
+- AK-47(Disassembly of weapons) | skartemka | CC Attribution | https://sketchfab.com/3d-models/none-a1a1750320864923884608db5dc0ea33
+- HK MP5 (9mm submachine gun) | quick_loop | CC Attribution | https://sketchfab.com/3d-models/none-c503d96157614fb78b5953d49e643b78
+- UZI | creationwasteland | CC Attribution | https://sketchfab.com/3d-models/none-fde60adc8aff4c61b6a8bea1f9e0743f
+- FN SCAR-H | Alex_Z | CC Attribution | https://sketchfab.com/3d-models/none-ba1c338e87fa45c99be0baef5aa8ccd7
+- Spas 12 | Luiz Bueno | CC Attribution | https://sketchfab.com/3d-models/none-614140daf5e4467fa0e36b6c23d70621
+- Kar98k | Kvark025 | CC Attribution | https://sketchfab.com/3d-models/none-a13963489aff4e1485491e1dcff70d92
+- AWM | ErhanMatur | CC Attribution | https://sketchfab.com/3d-models/none-bacc05ad5c074c9daa3aa7ca02766a6c
+- Desert Eagle | ELIZION | CC Attribution | https://sketchfab.com/3d-models/none-cabde59f5cf24effaf80536e35d04e95
+- M32-Grenade laucher | hpedrors | CC Attribution | https://sketchfab.com/3d-models/none-f7dea83e9f114de99f2e964572f8d7d7
+- RPG-7 | Tactical_Beard | CC Attribution | https://sketchfab.com/3d-models/none-01c0fa7bb9e0439cac27264b3119a3fd
+- Low-Poly F1 Hand Grenade | TastyTony | CC Attribution | https://sketchfab.com/3d-models/none-dc4f4797dea64bcb9e6bc609a8fbfbaf
+
+Ağaçlar (Sketchfab):
+- oak trees | DJMaesen | CC Attribution | https://sketchfab.com/3d-models/none-d841c3bcc5324daebee50f45619e05fc
+- Date Palm | evolveduk | CC Attribution | https://sketchfab.com/3d-models/none-11acf710e6c149daa8d6fb8cdc5d087f
+
+Araçlar (Sketchfab):
+- Generic Town Bus | own.guest | CC Attribution | https://sketchfab.com/3d-models/generic-town-bus-14fe03d792914d51b6c6250b393c44fd
+- Low Poly Car - BMW E30 1985 White | ROH3D | CC Attribution | https://sketchfab.com/3d-models/low-poly-car-bmw-e30-1985-white-9dea494b447e442fafbddfc7eccbf158
+- Mercedes Benz Sprinter 2006 | Max | CC Attribution | https://sketchfab.com/3d-models/mercedes-benz-sprinter-2006-f69de1315bb049c8946d57f6006acd73
+- BMW E36 M3 | Martin Trafas | CC Attribution | https://sketchfab.com/3d-models/bmw-e36-m3-762b90efd3dc413cb61c3e3c8097b8ac
+- Milano '95 - Low poly model | Daniel Zhabotinsky | CC Attribution | https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166
+- VAZ-2104 FREE | sMoKi | CC Attribution | https://sketchfab.com/3d-models/vaz-2104-free-ba563a31b4754a66a5f0e7f893145922
+- Renault Logan 2004 | Denis Petrushin | CC Attribution | https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c
+- Lowpoly Generic SUV | mk2design | CC Attribution | https://sketchfab.com/3d-models/lowpoly-generic-suv-edc994ad28ed438cb365c0e0389ac177
+
+Modeller oyun için sadeleştirildi, yeniden boyutlandırıldı ve bazılarının renkleri değiştirildi.
